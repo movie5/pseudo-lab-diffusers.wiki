@@ -19,6 +19,7 @@
 * optimizer
 * textual-inversion
 * LoRA
+* generator
 
 ### 한글로 번역할 단어들
 * push: 푸시
@@ -59,3 +60,5 @@
 
 ## 논의가 필요한 단어들
 * dependency
+* seamless(??) multi-GPU 
+* generator
